@@ -1,0 +1,4 @@
+interface:
+  display_name: "VB6 Inventory"
+  short_description: "Inventory VB6 projects before migration."
+  default_prompt: "Inventory this VB6 project and summarize forms, modules, data access, controls, references, and migration risks."

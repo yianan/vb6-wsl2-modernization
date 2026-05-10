@@ -1,0 +1,4 @@
+interface:
+  display_name: "VB6 Logic Extraction"
+  short_description: "Extract VB6 business logic into testable C#."
+  default_prompt: "Extract VB6 business rules into C# services and tests."

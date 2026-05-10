@@ -1,0 +1,4 @@
+interface:
+  display_name: "VB6 Data Migration"
+  short_description: "Migrate VB6 DAO/ADO and Access data layers."
+  default_prompt: "Migrate the VB6 data layer to EF Core with a WSL2-runnable database target."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "VB6 To WSL2 Modernization"
+  short_description: "Coordinate end-to-end VB6 to WSL2 .NET/React migrations."
+  default_prompt: "Plan and execute a VB6 migration to a WSL2-runnable .NET backend and React TypeScript frontend."

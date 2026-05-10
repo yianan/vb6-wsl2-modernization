@@ -1,0 +1,11 @@
+{
+  "name": "vb6-wsl2-modernization",
+  "description": "Portable skills for migrating classic VB6 applications to WSL2-runnable .NET and React applications.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Local"
+  },
+  "homepage": "https://example.com/vb6-wsl2-modernization",
+  "repository": "https://example.com/vb6-wsl2-modernization",
+  "license": "MIT"
+}

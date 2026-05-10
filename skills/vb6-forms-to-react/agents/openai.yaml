@@ -1,0 +1,4 @@
+interface:
+  display_name: "VB6 Forms To React"
+  short_description: "Turn VB6 forms into React TypeScript UI."
+  default_prompt: "Convert these VB6 forms and events into React TypeScript screens and components."

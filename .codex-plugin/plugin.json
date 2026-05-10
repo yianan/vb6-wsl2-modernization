@@ -1,0 +1,38 @@
+{
+  "name": "vb6-wsl2-modernization",
+  "version": "0.1.0",
+  "description": "Portable skills for migrating classic VB6 applications to WSL2-runnable .NET and React applications.",
+  "author": {
+    "name": "Local",
+    "email": "local@example.com",
+    "url": "https://example.com"
+  },
+  "homepage": "https://example.com/vb6-wsl2-modernization",
+  "repository": "https://example.com/vb6-wsl2-modernization",
+  "license": "MIT",
+  "keywords": [
+    "vb6",
+    "dotnet",
+    "react",
+    "wsl2",
+    "migration"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "VB6 WSL2 Modernization",
+    "shortDescription": "Migrate VB6 apps to WSL2-ready .NET and React.",
+    "longDescription": "A portable skill bundle for inventorying classic VB6 projects, planning web migrations, extracting business logic into C# services, moving DAO/ADO data access to EF Core, converting forms to React TypeScript, and building/testing the result fully inside WSL2.",
+    "developerName": "Local",
+    "category": "Development",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Plan this VB6 migration before coding.",
+      "Migrate this VB6 app to .NET and React.",
+      "Inventory this VB6 project for WSL2 modernization."
+    ],
+    "brandColor": "#2563EB"
+  }
+}
